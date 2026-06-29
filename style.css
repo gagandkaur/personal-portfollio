@@ -862,3 +862,71 @@ footer{
     }
 
 }
+/* Contact Form */
+
+#contactForm{
+    max-width:600px;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+#contactForm input,
+#contactForm textarea{
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+#contactForm textarea{
+    height:120px;
+    resize:none;
+}
+
+#contactForm button{
+    padding:15px;
+    background:#4f46e5;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#contactForm button:hover{
+    background:#3730a3;
+}
+
+#error{
+    text-align:center;
+    font-weight:bold;
+    color:red;
+}
+/* Dark Mode */
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode nav{
+    background:#1f1f1f;
+}
+
+.dark-mode .project-card,
+.dark-mode .about-card,
+.dark-mode .cert-card,
+.dark-mode .contact-card{
+    background:#222;
+    color:white;
+}
+
+#theme-btn{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
